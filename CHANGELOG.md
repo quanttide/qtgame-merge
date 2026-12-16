@@ -2,6 +2,10 @@
 
 ## 未发布
 
+- 站点下线：merge.game.quanttide.com 与 2048.game.quanttide.com 已在 CDN 删除，桶 qtgame-merge-site 已删
+
+## 未发布
+
 ### Removed
 
 - 量潮 2048 分离为独立仓 `qtgame-2048`：`src/index.html` 与发布链路随迁，站点迁至 2048.game.quanttide.com，本仓退为合并类游戏合集仓；`merge.game.quanttide.com` 指向同一站点，继续可用

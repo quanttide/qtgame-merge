@@ -4,7 +4,7 @@
 
 ## 当前状态
 
-无进行中内容。原在此仓的量潮 2048 已分离为独立仓 `qtgame-2048`，站点迁至 2048.game.quanttide.com；`merge.game.quanttide.com` 指向同一站点，继续可用。
+无进行中内容。原在此仓的量潮 2048 已分离为独立仓 `qtgame-2048`，站点迁至 2048.game.quanttide.com；两处域名均已下线（2048.game 与 merge.game 已从 CDN 删除）。
 
 ## 目录结构
 
